@@ -17,8 +17,8 @@ DB_PASSWORD = "211193"
 DB_PORT = "5433"
 
 # Настройки почты
-SENDER_EMAIL = "Almasba31@gmail.com"  # Ваш email
-SENDER_PASSWORD = "ctiv korv skcz xaow"      # Ваш пароль от почты
+SENDER_EMAIL = "nanannana@gmail.com"  # Ваш email
+SENDER_PASSWORD = "1221212121"      # Ваш пароль от почты
 SMTP_SERVER = "smtp.gmail.com"
 SMTP_PORT = 465
 
@@ -337,3 +337,4 @@ if __name__ == "__main__":
     notification_thread.start()
     
     bot.polling(none_stop=True)
+
